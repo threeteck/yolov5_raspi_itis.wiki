@@ -1,0 +1,1 @@
+Обучение YoloV5 с quantization-aware training с помощью SparseML
